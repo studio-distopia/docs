@@ -1,17 +1,17 @@
 # Distopia Docs
 
-[docs.distopia.top](https://docs.distopia.top) の VitePress ソース。ページは `docs/*.md`。
+VitePress source for [docs.distopia.top](https://docs.distopia.top). Pages live in `docs/*.md`.
 
 ```bash
-cp .env.example .env   # PUBLIC_BOT_ID を設定(Bot 招待リンク生成に必須)
+cp .env.example .env   # set PUBLIC_BOT_ID (required to generate the bot invite link)
 bun install
-bun run dev            # 開発サーバー
-bun run docs:build     # 本番ビルド → docs/.vitepress/dist
+bun run dev            # dev server
+bun run docs:build     # production build → docs/.vitepress/dist
 ```
 
 ## Cloudflare Pages
 
-| 項目 | 値 |
+| Setting | Value |
 |---|---|
 | Build command | `bun install --frozen-lockfile && bun run docs:build` |
 | Output directory | `docs/.vitepress/dist` |
