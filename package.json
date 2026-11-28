@@ -15,7 +15,7 @@
     "vitepress": "1.6.4"
   },
   "devDependencies": {
-    "@types/node": "24.13.3",
+    "@types/node": "26.6.10",
     "oxfmt": "0.80.0",
     "oxlint": "1.95.0",
     "skills": "1.9.1",
