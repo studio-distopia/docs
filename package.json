@@ -2,18 +2,23 @@
   "name": "distopia-docs",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
   "scripts": {
     "dev": "vitepress dev docs --host",
     "docs:build": "vitepress build docs",
     "preview": "vitepress preview docs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "dependencies": {
     "vitepress": "1.6.4"
   },
   "devDependencies": {
     "@types/node": "24.13.3",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "typescript": "6.0.3"
-  }
+  },
+  "packageManager": "bun@1.4.4"
 }

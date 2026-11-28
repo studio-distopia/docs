@@ -11,8 +11,8 @@ bun run docs:build     # production build → docs/.vitepress/dist
 
 ## Cloudflare Pages
 
-| Setting | Value |
-|---|---|
-| Build command | `bun install --frozen-lockfile && bun run docs:build` |
-| Output directory | `docs/.vitepress/dist` |
-| Env | `PUBLIC_BOT_ID`, `BUN_VERSION=1.4.4` |
+| Setting          | Value                                                 |
+| ---------------- | ----------------------------------------------------- |
+| Build command    | `bun install --frozen-lockfile && bun run docs:build` |
+| Output directory | `docs/.vitepress/dist`                                |
+| Env              | `PUBLIC_BOT_ID`, `BUN_VERSION=1.4.4`                  |
