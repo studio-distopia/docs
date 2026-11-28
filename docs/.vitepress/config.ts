@@ -32,7 +32,7 @@ export default defineConfig({
       { text: "コマンド一覧", link: "/commands" },
       { text: "Distopia", link: "https://distopia.top" },
     ],
-    socialLinks: [{ icon: "github", link: "https://github.com/studio-distopia/distopia" }],
+    socialLinks: [{ icon: "github", link: "https://github.com/studio-distopia/docs" }],
     search: {
       provider: "local",
       options: {
