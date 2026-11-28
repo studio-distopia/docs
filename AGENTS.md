@@ -23,3 +23,5 @@ Run `typecheck`, `lint` and `fmt:check` before finishing a change.
 ## Skills
 
 `.claude/skills/` (Claude Code) and `.agents/skills/` (Codex) are installed by the skills CLI and pinned in `skills-lock.json`. Don't edit them by hand; update with `bunx skills update`.
+
+Exception: `sync-docs` is this repo's own skill (`.agents/skills/sync-docs/`, run from Claude Code via `.claude/commands/sync-docs.md`). It regenerates `docs/*.md` from studio-distopia/distopia.

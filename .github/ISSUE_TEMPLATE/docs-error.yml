@@ -1,0 +1,22 @@
+name: 内容の誤り・古い情報
+description: ドキュメントの説明が間違っている、または実際の動作と違う
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: ページ
+      description: 該当ページのURL
+      placeholder: https://docs.distopia.top/bump
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: 間違っている箇所
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: 正しい内容・実際の動作
