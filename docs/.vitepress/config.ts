@@ -30,8 +30,20 @@ export default defineConfig({
     nav: [
       { text: "はじめに", link: "/register" },
       { text: "コマンド一覧", link: "/commands" },
-      { text: "Distopia", link: "https://distopia.top" },
+      {
+        text: "Distopia",
+        items: [
+          { text: "公式サイト", link: "https://distopia.top" },
+          { text: "利用規約", link: "https://distopia.top/terms" },
+          { text: "プライバシーポリシー", link: "https://distopia.top/privacy" },
+        ],
+      },
     ],
+    // VitePress shows the footer only on pages without a sidebar, so the nav dropdown above covers the rest.
+    footer: {
+      message:
+        '<a href="https://distopia.top/terms">利用規約</a> | <a href="https://distopia.top/privacy">プライバシーポリシー</a>',
+    },
     socialLinks: [{ icon: "github", link: "https://github.com/studio-distopia/docs" }],
     search: {
       provider: "local",
